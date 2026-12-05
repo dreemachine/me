@@ -6,11 +6,15 @@ title: Coursework
 
 ## Graduate Seminars  
 
+**Physicalism** - Rubenstein, Fall 2026  
+
 **Feminist Epistemology** - Novakovic, Spring 2026  
 
-**Graduate Seminar: Normativity and Its Relation to Reasons** - Ginsborg, Fall 2025 (audited)  
+**Normativity and Its Relation to Reasons** - Ginsborg, Fall 2025 (audited)  
 
 ## Upper-division Undergraduate Courses
+
+**Proseminar: Hannah Arendt** - Kaiser, Fall 2026
 
 **Philosophy of Physics** - Rubenstein, Spring 2026
 
@@ -29,3 +33,9 @@ title: Coursework
 **Philosophy of Perception** - Haddow, Summer 2025
 
 **Heidegger** - Rousse, Summer 2025
+
+## Related Coursework
+
+**Music Perception and Cognition** - Wagner, Fall 2026
+
+**Ancient Egyptian Religion** - Lucarelli, Fall 2026

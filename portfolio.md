@@ -33,7 +33,7 @@ title: Photography
   <figure style="--r:1.498"><a href="#lb-p8452"><img src="/assets/images/portraits/DSC8452.jpg" alt="Portrait"></a></figure>
 </div>
 <div class="prow">
-  <figure style="--r:1.498"><a href="#lb-p8288"><img src="/assets/images/portraits/DSC8288.jpg" alt="Portrait"></a></figure>
+  <figure style="--r:1.498"><a href="#lb-p8335"><img src="/assets/images/portraits/DSC8335.jpg" alt="Portrait"></a></figure>
   <figure style="--r:0.6675"><a href="#lb-p8510"><img src="/assets/images/portraits/DSC8510.jpg" alt="Portrait"></a></figure>
 </div>
 <div class="prow">
@@ -83,7 +83,7 @@ title: Photography
 <a href="#_" class="lightbox" id="lb-marquee"><span class="lightbox-close">&times;</span><img src="/assets/images/DSC5705.jpg" alt="Man in red light under a theater marquee"><span class="lb-cap">seeing red</span></a>
 <a href="#_" class="lightbox" id="lb-p8225"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8225.jpg" alt="Portrait"></a>
 <a href="#_" class="lightbox" id="lb-p8452"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8452.jpg" alt="Portrait"></a>
-<a href="#_" class="lightbox" id="lb-p8288"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8288.jpg" alt="Portrait"></a>
+<a href="#_" class="lightbox" id="lb-p8335"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8335.jpg" alt="Portrait"></a>
 <a href="#_" class="lightbox" id="lb-p8510"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8510.jpg" alt="Portrait"></a>
 <a href="#_" class="lightbox" id="lb-p8416"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8416.jpg" alt="Portrait"></a>
 <a href="#_" class="lightbox" id="lb-p8251"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8251.jpg" alt="Portrait"></a>

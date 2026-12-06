@@ -158,8 +158,8 @@ section:has(.gallery) { max-width: 960px; }
 
 /* make photos read as clickable: hover lift + an expand mark in the corner */
 .gallery a { position: relative; display: block; overflow: hidden; }
-.gallery a img { transition: transform .35s ease, filter .25s ease; }
-.gallery a:hover img, .gallery a:focus-visible img { transform: scale(1.02); filter: brightness(1.08); }
+.gallery a img { transition: transform .35s ease; }
+.gallery a:hover img, .gallery a:focus-visible img { transform: scale(1.02); }
 .gallery a::after {
   content: "";
   position: absolute; right: 10px; bottom: 10px; width: 30px; height: 30px; border-radius: 50%;
@@ -169,10 +169,14 @@ section:has(.gallery) { max-width: 960px; }
 .gallery a:hover::after, .gallery a:focus-visible::after { opacity: 1; transform: scale(1.08); }
 .stack a::after { opacity: 0; }
 .stack a { display: inline-block; max-width: 100%; }
-.gallery-hint { color: var(--text-muted); font-size: .8rem; letter-spacing: .04em; margin: -8px 0 14px; }
 @media (prefers-reduced-motion: reduce) { .gallery a img, .gallery a::after { transition: none; } .gallery a:hover img { transform: none; } }
 
-/* Shade of My Heart: coming tall on the left, together over going on the right */
+/* small epigraph above the first gallery, styled like the captions */
+.haiku { margin: 0 0 22px; color: #635e56; font-size: 0.78rem; letter-spacing: 0.04em; }
+.haiku p { margin: 0; line-height: 1.45; }
+.haiku .haiku-by { margin-top: 4px; }
+
+/* first gallery: coming tall on the left, together over going on the right */
 .triptych { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: auto auto; gap: 14px; }
 .triptych figure { display: flex; flex-direction: column; min-width: 0; }
 .triptych figure:first-child { grid-row: 1 / span 2; }

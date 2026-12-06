@@ -5,13 +5,16 @@ title: Photography
 
 
 <p class="portfolio-nav" markdown="1">
-[SOMY](#heart) | [Portraits](#portraits) | [Berkeley The City](#berkeley)
+[3](#heart) | [Portraits](#portraits) | [Berkeley The City](#berkeley)
 </p>
 
 <div class="gallery">
 
-<h2 id="heart">Shade of My Heart</h2>
-<p class="gallery-hint">click any photo to see it full size</p>
+<h2 id="heart">3</h2>
+<div class="haiku">
+  <p>If life transcends death,<br>then I will seek for you there.<br>If not, then there too.</p>
+  <p class="haiku-by">— Arjun Avasarala-Rao, <em>The Expanse</em></p>
+</div>
 <div class="triptych">
   <figure>
     <a href="#lb-coming"><img src="/assets/images/comingDSC5594.JPG" alt="coming"></a>

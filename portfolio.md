@@ -5,7 +5,7 @@ title: Photography
 
 
 <p class="portfolio-nav" markdown="1">
-[3](#heart) | [Portraits](#portraits) | [Berkeley The City](#berkeley)
+[3](#heart) | [Portraits](#portraits) | [Berkeley The City](#berkeley) | [Berkeley The School](#school)
 </p>
 
 <div class="gallery">
@@ -43,32 +43,98 @@ title: Photography
   <figure style="--r:0.6675"><a href="#lb-p8251"><img src="/assets/images/portraits/DSC8251.jpg" alt="Portrait"></a></figure>
   <figure style="--r:1.498"><a href="#lb-p8416"><img src="/assets/images/portraits/DSC8416.jpg" alt="Portrait"></a></figure>
 </div>
+<div class="prow">
+  <figure style="--r:1.5"><a href="#lb-p5433"><img src="/assets/images/portraits/DSC5433.jpg" alt="Portrait"></a></figure>
+  <figure style="--r:0.6665"><a href="#lb-p5384"><img src="/assets/images/portraits/DSC5384.jpg" alt="Portrait, double exposure with Sather Gate"></a></figure>
+</div>
+<div class="prow">
+  <figure style="--r:1.505"><a href="#lb-p5377c"><img src="/assets/images/portraits/DSC5377-color.jpg" alt="Portrait, double exposure with Sather Tower, color"></a></figure>
+  <figure style="--r:1.505"><a href="#lb-p5377b"><img src="/assets/images/portraits/DSC5377-bw.jpg" alt="Portrait, double exposure with Sather Tower, black and white"></a></figure>
+</div>
 
 <h2 id="berkeley">Berkeley The City</h2>
-<div class="stack">
-  <figure>
+<div class="prow">
+  <figure style="--r:1.296">
     <a href="#lb-strangers"><img src="/assets/images/strangers1DSC5659.JPG" alt="Friendly Strangers"></a>
     <figcaption>friendly strangers</figcaption>
   </figure>
-  <figure>
+  <figure style="--r:0.7145">
     <a href="#lb-street"><img src="/assets/images/berkeley1DSC5822.JPG" alt="Berkeley 1"></a>
     <figcaption>berkeley street</figcaption>
   </figure>
-  <figure>
+</div>
+<div class="prow">
+  <figure style="--r:1.326">
     <a href="#lb-city"><img src="/assets/images/berkeley2DSC5801.JPG" alt="Berkeley 2"></a>
     <figcaption>city view</figcaption>
   </figure>
-  <figure>
+</div>
+<div class="prow">
+  <figure style="--r:0.6675">
     <a href="#lb-rain"><img src="/assets/images/rain1DSC5777.JPG" alt="Wet tree trunk at night"></a>
     <figcaption>standing still</figcaption>
   </figure>
-  <figure>
+  <figure style="--r:1.5576">
     <a href="#lb-pegasus"><img src="/assets/images/bannedbooksDSC5708.JPG" alt="Banned Books Pegasus"></a>
     <figcaption>banned books at pegasus</figcaption>
   </figure>
-  <figure>
+</div>
+<div class="prow">
+  <figure style="--r:1.486">
     <a href="#lb-marquee"><img src="/assets/images/DSC5705.jpg" alt="Man in red light under a theater marquee"></a>
     <figcaption>seeing red</figcaption>
+  </figure>
+</div>
+
+<h2 id="school">Berkeley The School</h2>
+<div class="prow">
+  <figure style="--r:0.75">
+    <a href="#lb-s5295"><img src="/assets/images/school/DSC5295.jpg" alt="Sather Tower in fog"></a>
+  </figure>
+  <figure style="--r:1.5">
+    <a href="#lb-s5357"><img src="/assets/images/school/DSC5357.jpg" alt="Wheeler Hall"></a>
+  </figure>
+</div>
+<div class="prow">
+  <figure style="--r:1.5">
+    <a href="#lb-s5348"><img src="/assets/images/school/DSC5348.jpg" alt="Philosophy Hall"></a>
+  </figure>
+  <figure style="--r:0.6665">
+    <a href="#lb-s5347"><img src="/assets/images/school/DSC5347.jpg" alt="Sather Tower through an arch with eucalyptus"></a>
+  </figure>
+</div>
+<div class="prow">
+  <figure style="--r:1.5">
+    <a href="#lb-s5297"><img src="/assets/images/school/DSC5297.jpg" alt="UC Berkeley banner reflected in a pothole puddle"></a>
+  </figure>
+</div>
+<div class="prow">
+  <figure style="--r:1.5">
+    <a href="#lb-s5284"><img src="/assets/images/school/DSC5284.jpg" alt="Tree-lined road in fog with a walker"></a>
+  </figure>
+  <figure style="--r:1.5">
+    <a href="#lb-s5338"><img src="/assets/images/school/DSC5338.jpg" alt="Empty classroom"></a>
+  </figure>
+</div>
+<div class="prow">
+  <figure style="--r:1.5">
+    <a href="#lb-s5333"><img src="/assets/images/school/DSC5333.jpg" alt="Stairwell with a figure coming up"></a>
+  </figure>
+</div>
+<div class="prow">
+  <figure style="--r:0.5765">
+    <a href="#lb-s5143"><img src="/assets/images/school/DSC5143.jpg" alt="Colonnade with lamps at night"></a>
+  </figure>
+  <figure style="--r:1.5">
+    <a href="#lb-s5201"><img src="/assets/images/school/DSC5201.jpg" alt="Plaza at night with silhouettes and stairs"></a>
+  </figure>
+</div>
+<div class="prow">
+  <figure style="--r:1.5">
+    <a href="#lb-s5227"><img src="/assets/images/school/DSC5227.jpg" alt="Cyclist panned against a blurred background"></a>
+  </figure>
+  <figure style="--r:1.5">
+    <a href="#lb-s5218"><img src="/assets/images/school/DSC5218.jpg" alt="Person on a bench under a lamp among trees"></a>
   </figure>
 </div>
 
@@ -90,4 +156,20 @@ title: Photography
 <a href="#_" class="lightbox" id="lb-p8510"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8510.jpg" alt="Portrait"></a>
 <a href="#_" class="lightbox" id="lb-p8416"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8416.jpg" alt="Portrait"></a>
 <a href="#_" class="lightbox" id="lb-p8251"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC8251.jpg" alt="Portrait"></a>
+<a href="#_" class="lightbox" id="lb-p5433"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC5433.jpg" alt="Portrait"></a>
+<a href="#_" class="lightbox" id="lb-p5384"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC5384.jpg" alt="Portrait, double exposure with Sather Gate"></a>
+<a href="#_" class="lightbox" id="lb-p5377c"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC5377-color.jpg" alt="Portrait, double exposure with Sather Tower, color"></a>
+<a href="#_" class="lightbox" id="lb-p5377b"><span class="lightbox-close">&times;</span><img src="/assets/images/portraits/DSC5377-bw.jpg" alt="Portrait, double exposure with Sather Tower, black and white"></a>
+<a href="#_" class="lightbox" id="lb-s5295"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5295.jpg" alt="Sather Tower in fog"></a>
+<a href="#_" class="lightbox" id="lb-s5357"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5357.jpg" alt="Wheeler Hall"></a>
+<a href="#_" class="lightbox" id="lb-s5348"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5348.jpg" alt="Philosophy Hall"></a>
+<a href="#_" class="lightbox" id="lb-s5347"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5347.jpg" alt="Sather Tower through an arch with eucalyptus"></a>
+<a href="#_" class="lightbox" id="lb-s5284"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5284.jpg" alt="Tree-lined road in fog with a walker"></a>
+<a href="#_" class="lightbox" id="lb-s5338"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5338.jpg" alt="Empty classroom"></a>
+<a href="#_" class="lightbox" id="lb-s5297"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5297.jpg" alt="UC Berkeley banner reflected in a pothole puddle"></a>
+<a href="#_" class="lightbox" id="lb-s5333"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5333.jpg" alt="Stairwell with a figure coming up"></a>
+<a href="#_" class="lightbox" id="lb-s5143"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5143.jpg" alt="Colonnade with lamps at night"></a>
+<a href="#_" class="lightbox" id="lb-s5201"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5201.jpg" alt="Plaza at night with silhouettes and stairs"></a>
+<a href="#_" class="lightbox" id="lb-s5227"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5227.jpg" alt="Cyclist panned against a blurred background"></a>
+<a href="#_" class="lightbox" id="lb-s5218"><span class="lightbox-close">&times;</span><img src="/assets/images/school/DSC5218.jpg" alt="Person on a bench under a lamp among trees"></a>
 </div>

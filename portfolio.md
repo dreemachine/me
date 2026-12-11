@@ -5,7 +5,7 @@ title: Photography
 
 
 <p class="portfolio-nav" markdown="1">
-[3](#heart) | [Portraits](#portraits) | [Berkeley The City](#berkeley) | [Berkeley The School](#school)
+[3](#heart) | [Portraits](#portraits) | [Berkeley, The City](#berkeley) | [Berkeley, The School](#school)
 </p>
 
 <div class="gallery">
@@ -52,7 +52,7 @@ title: Photography
   <figure style="--r:1.505"><a href="#lb-p5377b"><img src="/assets/images/portraits/DSC5377-bw.jpg" alt="Portrait, double exposure with Sather Tower, black and white"></a></figure>
 </div>
 
-<h2 id="berkeley">Berkeley The City</h2>
+<h2 id="berkeley">Berkeley, The City</h2>
 <div class="prow">
   <figure style="--r:1.296">
     <a href="#lb-strangers"><img src="/assets/images/strangers1DSC5659.JPG" alt="Friendly Strangers"></a>
@@ -86,7 +86,7 @@ title: Photography
   </figure>
 </div>
 
-<h2 id="school">Berkeley The School</h2>
+<h2 id="school">Berkeley, The School</h2>
 <div class="prow">
   <figure style="--r:0.75">
     <a href="#lb-s5295"><img src="/assets/images/school/DSC5295.jpg" alt="Sather Tower in fog"></a>

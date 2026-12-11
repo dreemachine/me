@@ -225,6 +225,21 @@ section:has(.gallery) { max-width: 960px; }
   transition: opacity 0.15s;
 }
 
+.project-screenshots figure {
+  margin: 0;
+  width: 200px;
+}
+
+.project-screenshots figure img {
+  width: 100%;
+}
+
+.project-screenshots figcaption {
+  margin-top: 6px;
+  font-size: 0.85em;
+  line-height: 1.35;
+}
+
 .project-screenshots img:hover {
   opacity: 0.8;
 }
@@ -374,4 +389,16 @@ section:has(.gallery) { max-width: 960px; }
     max-width: 100%;
     padding: 32px 0 60px;
   }
+}
+
+.project-subhead {
+  margin: 1.4em 0 0.4em;
+  font-size: 1em;
+  color: var(--text-muted);
+}
+
+hr.project-divider {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 2.5em 0;
 }

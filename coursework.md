@@ -40,4 +40,4 @@ title: Coursework
 
 **Ancient Egyptian Religion** - Lucarelli, Fall 2026
 
-**Brain, Mind, and Behavior** - Summer 2026
+**Brain, Mind, and Behavior** - Presti, Summer 2026

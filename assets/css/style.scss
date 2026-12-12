@@ -402,3 +402,34 @@ hr.project-divider {
   border-top: 1px solid var(--border);
   margin: 2.5em 0;
 }
+
+/* Document pages (PDF shown in the page via PDF.js) */
+.doc-actions { margin: 0 0 18px; }
+
+.doc-btn {
+  display: inline-block;
+  font-size: 0.9rem;
+  padding: 7px 14px;
+  border: 1px solid var(--text);
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.doc-btn:hover { background: var(--text); color: var(--bg); }
+
+.pdf-embed {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+}
+
+.doc-back { margin-top: 18px; font-size: 0.9rem; }
+
+.inspired {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text-muted);
+}

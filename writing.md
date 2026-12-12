@@ -9,4 +9,5 @@ Coming soon.
 
 ## Speculative Fiction
 
-Coming soon.
+[Exhibit Fragment: Chemohistory Assay](/chemohistory-assay.html)<br>
+<span class="inspired">Inspired by Ursula K. Le Guin</span>

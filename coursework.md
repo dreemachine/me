@@ -39,3 +39,5 @@ title: Coursework
 **Music Perception and Cognition** - Wagner, Fall 2026
 
 **Ancient Egyptian Religion** - Lucarelli, Fall 2026
+
+**Brain, Mind, and Behavior** - Summer 2026

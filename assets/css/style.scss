@@ -3,10 +3,11 @@
 @import "{{ site.theme }}";
 
 :root {
-  --bg: #faf9f7;
+  --bg: #f6f3ee;
   --text: #24211d;
   --text-muted: #7a756c;
   --border: #e4ded3;
+  --accent: #4a3055; /* aubergine-violet */
   --font-serif: Georgia, "Times New Roman", serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   --sidebar-width: 220px;
@@ -26,12 +27,17 @@ body {
 
 a {
   color: var(--text);
-  text-decoration-color: var(--border);
+  text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
   text-underline-offset: 3px;
 }
 
 a:hover {
-  text-decoration-color: var(--text);
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
 }
 
 /* Layout */
@@ -50,6 +56,7 @@ header {
   position: sticky;
   top: 56px;
   padding-top: 56px;
+  padding-right: 0; /* theme adds 320px under 960px wide */
 }
 
 header h1 {
@@ -74,6 +81,8 @@ section {
   min-width: 0;
   max-width: var(--content-max-width);
   padding: 56px 0 80px;
+  border: 0;  /* theme draws grey lines above/below under 960px wide */
+  margin: 0;
 }
 
 /* Navigation */
@@ -97,7 +106,7 @@ nav a {
 nav a:hover,
 nav a.active {
   color: var(--text);
-  border-bottom-color: var(--text);
+  border-bottom-color: var(--accent);
 }
 
 .nav-break {
@@ -232,6 +241,8 @@ section:has(.gallery) { max-width: 960px; }
 
 .project-screenshots figure img {
   width: 100%;
+  aspect-ratio: 4 / 3;  /* same height for every thumbnail; wider photos are trimmed at the sides */
+  object-fit: cover;
 }
 
 .project-screenshots figcaption {
@@ -432,4 +443,87 @@ hr.project-divider {
   font-size: 0.85rem;
   font-style: italic;
   color: var(--text-muted);
+}
+
+/* ---- Finishing touches ---- */
+
+/* faint paper grain under everything (tiled SVG noise, ~2% warm brown) */
+body {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .29 0 0 0 0 .22 0 0 0 0 .16 0 0 0 .025 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* links: hairline underline, colour eases in on hover */
+a {
+  text-decoration-thickness: 1px;
+  transition: color .18s ease, text-decoration-color .18s ease;
+}
+nav a, .portfolio-nav a {
+  transition: color .18s ease, border-color .18s ease;
+}
+a:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* small letter-spaced labels, matching the sidebar */
+.project-subhead {
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* theme's cool greys -> the site's warm ones */
+hr { background: var(--border); }
+blockquote { border-left-color: var(--accent); color: var(--text-muted); }
+pre { background: color-mix(in srgb, var(--border) 35%, var(--bg)); border-color: var(--border); }
+th, td { border-bottom-color: var(--border); }
+
+/* drop-down sections (Projects page) */
+.project-more { margin: 1.4em 0 0; }
+.project-more > summary {
+  list-style: none;
+  cursor: pointer;
+  width: fit-content;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: color .18s ease;
+}
+.project-more > summary::-webkit-details-marker { display: none; }
+.project-more > summary::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform .2s ease;
+  flex-shrink: 0;
+}
+.project-more[open] > summary::before { transform: rotate(45deg) translate(-1px, -1px); }
+.project-more > summary:hover { color: var(--accent); }
+.project-more > summary:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+.project-more[open] > summary { margin-bottom: 0.6em; }
+
+/* sidebar and photo-category links: underline draws in from the left on hover
+   (links in body text just deepen their faint underline instead) */
+nav a,
+.portfolio-nav a {
+  border-bottom: 0;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  padding-bottom: 3px;
+  transition: color .18s ease, background-size .35s cubic-bezier(.2, .7, .3, 1);
+}
+nav a:hover, nav a.active,
+.portfolio-nav a:hover {
+  background-size: 100% 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a, nav a, .portfolio-nav a, .project-more > summary, .project-more > summary::before { transition: none; }
 }

@@ -41,11 +41,15 @@ Designed and built a multi-purpose media and art studio from the ground up - I l
 
 I designed the studio myself from the ground up with the help of the Lucid app and Google Sheets. I built it with my grandfather, a master carpenter.
 
-<p class="project-subhead">Goals & Notable features:</p>
+<details class="project-more" markdown="1">
+<summary class="project-subhead">Goals & Notable features:</summary>
 
 The studio was built with the aim of creating a multi-purpose creative space with an emphasis on music listening that is both functional & cost-friendly. I envisioned a space to work and be creative, both physically and musically. I also wanted a space I could invite friends to for intimate listening sessions. To accomplish this, I did extensive research in sound-proofing techniques and audio recording standards.
 
-<p class="project-subhead">Highlights from the final design:</p>
+</details>
+
+<details class="project-more" markdown="1">
+<summary class="project-subhead">Highlights from the final design:</summary>
 
 - Poured concrete foundation for stability
 - 4 inches of mineral wool insulation for thermal and acoustic benefits
@@ -60,6 +64,8 @@ The studio was built with the aim of creating a multi-purpose creative space wit
 - Flat roof with overbuilt rafters for eventual addition of rooftop patio
 
 Laid out and installed all electrical work under the supervision of a master electrician.
+
+</details>
 
 <div class="project-screenshots">
   <figure>

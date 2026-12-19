@@ -1,0 +1,92 @@
+---
+layout: null
+---
+{%- comment -%}
+  Page template for an AION 2 crew video. A page only needs front matter:
+    layout: aion-video, permalink, slug, title, crew, feat, foot, video, thumb, accent, glow
+  (see techno2-koa-special.html). Add the same slug to _data/aion_videos.yml for the gallery.
+{%- endcomment -%}
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} ~*~ xXxSANTA_SHUFFLE_CREWxXx</title>
+  <meta name="description" content="{{ page.feat }}">
+  <meta name="robots" content="noindex">
+
+  <meta property="og:site_name" content="dreemachine">
+  <meta property="og:title" content="{{ page.title }} ~*~ xXxSANTA_SHUFFLE_CREWxXx">
+  <meta property="og:description" content="{{ page.feat }}">
+  <meta property="og:type" content="video.other">
+  <meta property="og:url" content="https://dreemachine.com{{ page.permalink }}">
+  <meta property="og:image" content="https://dreemachine.com{{ page.thumb }}">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:video" content="https://dreemachine.com{{ page.video }}">
+  <meta property="og:video:url" content="https://dreemachine.com{{ page.video }}">
+  <meta property="og:video:secure_url" content="https://dreemachine.com{{ page.video }}">
+  <meta property="og:video:type" content="video/mp4">
+  <meta property="og:video:width" content="1920">
+  <meta property="og:video:height" content="1080">
+  <meta name="theme-color" content="{{ page.accent }}">
+  <meta name="twitter:card" content="player">
+  <meta name="twitter:title" content="{{ page.title }} ~*~ xXxSANTA_SHUFFLE_CREWxXx">
+  <meta name="twitter:image" content="https://dreemachine.com{{ page.thumb }}">
+  <meta name="twitter:player" content="https://dreemachine.com{{ page.permalink }}">
+  <meta name="twitter:player:width" content="1920">
+  <meta name="twitter:player:height" content="1080">
+  <meta name="twitter:player:stream" content="https://dreemachine.com{{ page.video }}">
+  <meta name="twitter:player:stream:content_type" content="video/mp4">
+
+  <script>window.goatcounter = { path: function (p) { return location.host + p } }</script>
+  <script data-goatcounter="https://dreemachine.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      --accent: {{ page.accent }}; --glow: {{ page.glow }};
+      --more-accent: {{ page.accent }}; --more-glow: {{ page.glow }};
+      background: radial-gradient(ellipse at top, #2a0640 0%, #0a0014 55%, #000 100%);
+      color: #f4e9ff;
+      font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive;
+      display: flex; flex-direction: column; align-items: center;
+      padding: 2.2rem 1rem 3rem;
+    }
+    h1 {
+      font-family: Impact, "Arial Black", sans-serif;
+      font-weight: normal; letter-spacing: .04em;
+      font-size: clamp(2rem, 6vw, 4.2rem);
+      margin: 0 0 .2rem; text-align: center; line-height: 1.05;
+      background: linear-gradient(180deg, #fff 0%, #bfe0ff 45%, #5a78c8 52%, #f4f4ff 70%, #8c4ad0 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 0 10px var(--accent)) drop-shadow(0 0 22px #7a2cff);
+    }
+    .crew { font-size: clamp(1rem, 2.6vw, 1.5rem); margin: 0 0 .3rem; text-align: center;
+      text-shadow: 0 0 8px #00eaff, 0 0 16px #00eaff; }
+    .feat { font-size: clamp(.95rem, 2.2vw, 1.25rem); margin: 0 0 1.4rem; text-align: center; color: #ffd6f6;
+      text-shadow: 0 0 8px var(--accent); max-width: 1100px; }
+    .player {
+      width: min(100%, 1100px); border-radius: 10px; overflow: hidden;
+      box-shadow: 0 0 0 3px var(--accent), 0 0 30px 6px var(--glow), 0 0 70px 10px rgba(0, 234, 255, .25);
+      background: #000;
+    }
+    video { display: block; width: 100%; height: auto; }
+    .foot { margin-top: 1.4rem; font-size: .95rem; opacity: .8; text-align: center; }
+    .foot a { color: #9ff7ff; }
+  </style>
+</head>
+<body>
+  <p class="crew">{{ page.crew | default: "xXxSANTA_SHUFFLE_CREWxXx" }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="feat">{{ page.feat }}</p>
+  <div class="player">
+    <video controls playsinline preload="metadata" poster="{{ page.thumb }}">
+      <source src="{{ page.video }}" type="video/mp4">
+    </video>
+  </div>
+  <p class="foot">{{ page.foot }} &nbsp;·&nbsp; <a href="/">dreemachine</a></p>
+  {% include aion-videos.html current=page.slug %}
+</body>
+</html>

@@ -1,0 +1,32 @@
+# AION 2 crew videos. Newest first. Every hidden video page and the /aion2/ gallery read this list,
+# so a new video is one entry here (plus its page, thumb and mp4).
+- slug: techno2-koa-special
+  title: "TECHNO DANCE: KOA SPECIAL"
+  sub: "~* featuring Koakai *~"
+  thumb: /assets/images/techno2-koa_special-thumb.jpg
+  accent: "#00ff9c"
+  glow: "rgba(0, 255, 156, .5)"
+- slug: techno2-siel-west
+  title: "TECHNO DANCE: SIEL WEST EDITION"
+  sub: "~* Siel West 4 lyfe *~"
+  thumb: /assets/images/techno2-siel_west-thumb.jpg
+  accent: "#00eaff"
+  glow: "rgba(0, 234, 255, .5)"
+- slug: techno2-megamix
+  title: "TECHNO DANCE: ROUND 2"
+  sub: "~* emote megamix 2 *~"
+  thumb: /assets/images/techno2-megamix-thumb.jpg
+  accent: "#7cff2a"
+  glow: "rgba(124, 255, 42, .5)"
+- slug: happy-holidays
+  title: AION 2 HAPPY HOLIDAYS
+  sub: "~* featuring Cypherina & Ranna *~"
+  thumb: /assets/images/happy-holidays-thumb.jpg
+  accent: "#f0c24a"
+  glow: "rgba(240, 194, 74, .5)"
+- slug: techno-dance
+  title: AION 2 TECHNO DANCE
+  sub: "~* featuring Cypherina & Shihouin *~"
+  thumb: /assets/images/techno-dance-thumb.jpg
+  accent: "#ff1ec8"
+  glow: "rgba(255, 30, 200, .5)"

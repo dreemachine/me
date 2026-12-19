@@ -1,0 +1,182 @@
+---
+layout: null
+permalink: /aion2/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AION 2 videos ~*~ xXxSANTA_SHUFFLE_CREWxXx</title>
+  <meta name="description" content="every AION 2 crew video ~*~ Siel West 4 lyfe">
+  <meta name="robots" content="noindex">
+
+  <meta property="og:site_name" content="dreemachine">
+  <meta property="og:title" content="AION 2 VIDEOS ~*~ xXxSANTA_SHUFFLE_CREWxXx">
+  <meta property="og:description" content="every AION 2 crew video ~*~ Siel West 4 lyfe">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dreemachine.com/aion2/">
+  <meta property="og:image" content="https://dreemachine.com{{ site.data.aion_videos[0].thumb }}">
+  <meta name="theme-color" content="#ff1ec8">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script>window.goatcounter = { path: function (p) { return location.host + p } }</script>
+  <script data-goatcounter="https://dreemachine.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      background: radial-gradient(ellipse at top, #2a0640 0%, #0a0014 55%, #000 100%);
+      background-attachment: fixed;
+      color: #f4e9ff;
+      font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive;
+      display: flex; flex-direction: column; align-items: center;
+      min-height: 100vh;
+      padding: 2.2rem 0 3rem; justify-content: center;
+    }
+    .crew { font-size: clamp(1rem, 2.6vw, 1.5rem); margin: 0 0 .3rem; text-align: center;
+      text-shadow: 0 0 8px #00eaff, 0 0 16px #00eaff; }
+    h1 {
+      font-family: Impact, "Arial Black", sans-serif;
+      font-weight: normal; letter-spacing: .04em;
+      font-size: clamp(2.2rem, 6vw, 4.4rem);
+      margin: 0 0 .2rem; text-align: center; line-height: 1.05;
+      background: linear-gradient(180deg, #fff 0%, #bfe0ff 45%, #5a78c8 52%, #f4f4ff 70%, #8c4ad0 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 0 10px #ff1ec8) drop-shadow(0 0 22px #7a2cff);
+    }
+    .sub { font-size: clamp(.95rem, 2.2vw, 1.25rem); margin: 0 0 1.8rem; text-align: center; color: #ffd6f6;
+      text-shadow: 0 0 8px #ff1ec8; }
+
+    /* carousel: 3 cards on a big screen, 2 on a tablet, 1 on a phone */
+    .carousel { position: relative; width: min(100%, 1760px); padding: 0 3.4rem; }
+    .track {
+      --per: 3; --gap: 2rem;
+      display: flex; gap: var(--gap);
+      overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+      padding: 2rem 1.6rem 2.4rem; scroll-padding-inline: 1.6rem;            /* room for the glow and the hover lift */
+      scrollbar-width: none;
+    }
+    .track::-webkit-scrollbar { display: none; }
+    .card {
+      flex: 0 0 calc((100% - (var(--per) - 1) * var(--gap)) / var(--per));
+      scroll-snap-align: start;
+      display: block; text-decoration: none; color: inherit;
+      border-radius: 10px; overflow: hidden; background: #000;
+      box-shadow: 0 0 0 3px var(--accent), 0 0 22px 4px var(--glow), 0 0 60px 8px rgba(0, 234, 255, .14);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .card:hover, .card:focus-visible {
+      transform: translateY(-5px) scale(1.035); outline: none;
+      box-shadow: 0 0 0 3px var(--accent), 0 0 34px 9px var(--glow), 0 0 80px 14px rgba(0, 234, 255, .22);
+    }
+    .thumb { position: relative; }
+    .thumb img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .play {
+      position: absolute; inset: 0; display: grid; place-items: center;
+      opacity: 0; transition: opacity .18s ease;
+      background: radial-gradient(circle, rgba(0, 0, 0, .35) 0%, rgba(0, 0, 0, 0) 60%);
+    }
+    .play::before {
+      content: ""; width: 0; height: 0; margin-left: 10px;
+      border-style: solid; border-width: 26px 0 26px 44px;
+      border-color: transparent transparent transparent #fff;
+      filter: drop-shadow(0 0 10px var(--accent));
+    }
+    .card:hover .play, .card:focus-visible .play { opacity: 1; }
+    .label { padding: .7rem .8rem .85rem; text-align: center; }
+    .label b { display: block; font-family: Impact, "Arial Black", sans-serif; font-weight: normal;
+      letter-spacing: .04em; font-size: clamp(1.1rem, 1.7vw, 1.45rem); }
+    .label small { display: block; margin-top: .2rem; font-size: .9rem; color: #ffd6f6; opacity: .9; }
+
+    .arrow {
+      position: absolute; top: 50%; transform: translateY(-60%);
+      width: 2.8rem; height: 2.8rem; border-radius: 50%;
+      border: 2px solid #ff1ec8; background: rgba(10, 0, 20, .85); color: #fff;
+      font-size: 1.4rem; line-height: 1; cursor: pointer;
+      box-shadow: 0 0 14px 2px rgba(255, 30, 200, .5);
+      transition: box-shadow .15s ease, opacity .15s ease;
+    }
+    .arrow:hover { box-shadow: 0 0 22px 6px rgba(255, 30, 200, .7); }
+    .arrow:disabled { opacity: .25; cursor: default; box-shadow: none; }
+    .prev { left: .4rem; } .next { right: .4rem; }
+    .dots { display: flex; gap: .55rem; justify-content: center; margin-top: .2rem; }
+    .dots button { width: .7rem; height: .7rem; padding: 0; border-radius: 50%; border: 0; cursor: pointer;
+      background: rgba(255, 255, 255, .25); }
+    .dots button.on { background: #ff1ec8; box-shadow: 0 0 8px #ff1ec8; }
+
+    @media (max-width: 1000px) { .track { --per: 2; } }
+    @media (max-width: 640px)  { .track { --per: 1; --gap: 1.2rem; } .carousel { padding: 0 2.6rem; }
+      .arrow { width: 2.2rem; height: 2.2rem; font-size: 1.1rem; } }
+
+    .foot { margin-top: 1.8rem; font-size: .95rem; opacity: .8; text-align: center; }
+    .foot a { color: #9ff7ff; }
+  </style>
+</head>
+<body>
+  <p class="crew">xXxSANTA_SHUFFLE_CREWxXx</p>
+  <h1>AION 2 VIDEOS</h1>
+  <p class="sub">~* Siel West 4 lyfe *~</p>
+
+  <div class="carousel">
+    <button class="arrow prev" type="button" aria-label="Previous videos">&#9664;</button>
+    <div class="track" id="track">
+      {%- for v in site.data.aion_videos %}
+      <a class="card" href="/{{ v.slug }}/" style="--accent: {{ v.accent }}; --glow: {{ v.glow }};">
+        <div class="thumb">
+          <img src="{{ v.thumb }}" alt="{{ v.title }}" loading="lazy">
+          <span class="play" aria-hidden="true"></span>
+        </div>
+        <div class="label"><b>{{ v.title }}</b><small>{{ v.sub }}</small></div>
+      </a>
+      {%- endfor %}
+    </div>
+    <button class="arrow next" type="button" aria-label="Next videos">&#9654;</button>
+  </div>
+  <div class="dots" id="dots"></div>
+
+  <p class="foot"><a href="/">dreemachine</a></p>
+
+  <script>
+    (function () {
+      var track = document.getElementById('track');
+      var cards = track.querySelectorAll('.card');
+      var prev = document.querySelector('.prev'), next = document.querySelector('.next');
+      var dots = document.getElementById('dots');
+      function perView() { return parseInt(getComputedStyle(track).getPropertyValue('--per'), 10) || 1; }
+      function step() { return cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : track.clientWidth; }
+      function pages() { return Math.max(1, cards.length - perView() + 1); }
+      function index() { return Math.round(track.scrollLeft / step()); }
+      function build() {
+        dots.innerHTML = '';
+        if (pages() < 2) { dots.hidden = true; return; }
+        dots.hidden = false;
+        for (var i = 0; i < pages(); i++) {
+          var b = document.createElement('button');
+          b.type = 'button'; b.setAttribute('aria-label', 'Go to video ' + (i + 1));
+          b.addEventListener('click', (function (k) { return function () { go(k); }; })(i));
+          dots.appendChild(b);
+        }
+        update();
+      }
+      function go(i) { track.scrollTo({ left: Math.max(0, Math.min(pages() - 1, i)) * step() }); }
+      function update() {
+        var i = index();
+        prev.disabled = i <= 0; next.disabled = i >= pages() - 1;
+        Array.prototype.forEach.call(dots.children, function (d, k) { d.classList.toggle('on', k === i); });
+      }
+      prev.addEventListener('click', function () { go(index() - 1); });
+      next.addEventListener('click', function () { go(index() + 1); });
+      track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') go(index() - 1);
+        if (e.key === 'ArrowRight') go(index() + 1);
+      });
+      window.addEventListener('resize', build);
+      build();
+    })();
+  </script>
+</body>
+</html>

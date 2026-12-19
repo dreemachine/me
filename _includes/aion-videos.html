@@ -1,22 +1,21 @@
 {%- comment -%}
   "More from the crew" box for the hidden AION 2 video pages.
   Usage: {% include aion-videos.html current="techno-dance" %}
-  Add a new video by adding one entry to the list below; every page then links to it.
+  The list lives in _data/aion_videos.yml; the full gallery is /aion2/.
 {%- endcomment -%}
-{%- assign vids = "techno-dance|AION 2 TECHNO DANCE|/assets/images/techno-dance-thumb.jpg;happy-holidays|AION 2 HAPPY HOLIDAYS|/assets/images/happy-holidays-thumb.jpg" | split: ";" -%}
 <section class="more">
   <p class="more-title">~*~ more from xXxSANTA_SHUFFLE_CREWxXx ~*~</p>
   <div class="more-row">
-  {%- for v in vids -%}
-    {%- assign f = v | split: "|" -%}
-    {%- if f[0] != include.current %}
-    <a class="more-card" href="/{{ f[0] }}/">
-      <img src="{{ f[2] }}" alt="{{ f[1] }}" loading="lazy">
-      <span>{{ f[1] }}</span>
+  {%- for v in site.data.aion_videos -%}
+    {%- if v.slug != include.current %}
+    <a class="more-card" href="/{{ v.slug }}/">
+      <img src="{{ v.thumb }}" alt="{{ v.title }}" loading="lazy">
+      <span>{{ v.title }}</span>
     </a>
     {%- endif -%}
   {%- endfor %}
   </div>
+  <p class="more-all"><a href="/aion2/">~* see all the videos *~</a></p>
 </section>
 <style>
   .more { margin-top: 2rem; text-align: center; width: min(100%, 1100px); }
@@ -31,4 +30,6 @@
   .more-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
   .more-card span { display: block; padding: .45rem .5rem .55rem; font-family: Impact, "Arial Black", sans-serif;
     letter-spacing: .04em; font-size: 1.05rem; }
+  .more-all { margin: 1rem 0 0; font-size: .95rem; }
+  .more-all a { color: #9ff7ff; text-shadow: 0 0 8px rgba(0, 234, 255, .6); }
 </style>
